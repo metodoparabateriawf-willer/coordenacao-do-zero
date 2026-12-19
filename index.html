@@ -367,7 +367,7 @@ document.querySelector('.vthumb').addEventListener('click',function(){var v=docu
 </script>
 <script>
 /* checkout: passa as UTMs do anúncio para a Hotmart e avisa o pixel do clique */
-(function(){var q=location.search.slice(1);document.querySelectorAll('a[href*="pay.hotmart.com"]').forEach(function(a){if(q){a.href+=(a.href.indexOf('?')<0?'?':'&')+q}a.addEventListener('click',function(){if(window.fbq)fbq('track','InitiateCheckout',{value:19.90,currency:'BRL',content_name:'Coordenação do Zero'})})})})();
+(function(){var q=location.search.slice(1);document.querySelectorAll('a[href*="pay.hotmart.com"]').forEach(function(a){if(q){a.href+=(a.href.indexOf('?')<0?'?':'&')+q}a.addEventListener('click',function(){if(window.fbq)fbq('trackCustom','CliqueComprar',{value:19.90,currency:'BRL',content_name:'Coordenação do Zero'})})})})();
 </script>
 </body>
 </html>
