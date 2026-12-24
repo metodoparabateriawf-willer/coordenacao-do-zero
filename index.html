@@ -163,6 +163,17 @@ p+p{margin-top:16px}
 .fim .btn{position:relative}
 footer{border-top:1px solid rgba(206,170,108,.15);padding:28px 0 40px;text-align:center;font-size:13px;color:rgba(245,245,245,.5)}
 
+/* versão enxuta: 4 passos, 3 itens e depoimentos */
+.quatro{grid-template-columns:repeat(2,1fr);margin-top:30px}
+.quatro li{align-items:center;border:1px solid rgba(206,170,108,.25);border-radius:18px;padding:18px 22px;background:linear-gradient(180deg,rgba(245,245,245,.05),rgba(245,245,245,.01));font-weight:700;color:#F5F5F5}
+.depois b{color:#F5F5F5}
+.recebe.tres{grid-template-columns:repeat(3,1fr)}
+.depo{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
+.depo .card{flex:1 1 280px;max-width:640px;margin:0;text-align:center}
+.depo .card p{font-size:18px;color:#F5F5F5;font-weight:600}
+.depo footer{border:0;padding:16px 0 0;font-size:15px;font-weight:800;color:#CEAA6C}
+.depo-nota{margin-top:18px;text-align:center;font-size:14px;color:rgba(245,245,245,.6)}
+
 /* celular */
 @media (max-width:700px){
  .hero{min-height:0}
@@ -187,7 +198,8 @@ footer{border-top:1px solid rgba(206,170,108,.15);padding:28px 0 40px;text-align
  .livro{padding:12px 10px}.livro b{font-size:14px}.livro small{font-size:7px;letter-spacing:1px}.livro .pg{font-size:9px}
  .strip{font-size:14px}
  .checks label{font-size:16px;padding:16px 16px;gap:12px}
- .cards,.recebe{grid-template-columns:1fr}
+ .cards,.recebe,.recebe.tres,.quatro{grid-template-columns:1fr}
+ .quatro{gap:10px}.quatro li{padding:14px 18px}
  .card{padding:28px 24px}
  .autor{grid-template-columns:1fr;gap:26px}
  .foto-autor{max-width:280px;margin:0 auto}.foto-autor .selo{right:-14px;bottom:-18px;width:100px}.foto-autor .selo b{font-size:30px}
@@ -265,39 +277,31 @@ fbq('init','1936413763468955');fbq('track','PageView');
  </div>
 </section>
 
-<!-- BLOCO 4 · por que trava -->
+<!-- BLOCO 4 · por que trava e o método -->
 <section class="sec wrap">
  <div class="narrow">
-  <h2>O problema começou <span class="g">antes de você sentar na bateria</span></h2>
+  <h2>Sua coordenação começa <span class="g">antes da bateria</span></h2>
   <div class="lead muted">
-   <p>Quase todo mundo aprende do mesmo jeito: senta na bateria e tenta tocar a música.</p>
-   <p>Mão, pé, tempo e música, tudo ao mesmo tempo. O cérebro não dá conta, e você conclui que não tem jeito pra coisa.</p>
-   <p>Quem começou assim e seguiu sem um estudo planejado acaba travado. Toca sempre as mesmas coisas e não sabe por que parou de evoluir.</p>
-   <p style="color:#F5F5F5;font-weight:700">Faltou a base. E essa base se treina fora da bateria.</p>
+   <p>Quase todo mundo senta na bateria e já tenta tocar a música. Mão, pé, tempo e música, tudo ao mesmo tempo. O cérebro não dá conta, e você trava.</p>
+   <p style="color:#F5F5F5;font-weight:700">No Coordenação do Zero, você treina uma coisa por vez:</p>
   </div>
+  <ol class="passos quatro">
+   <li>Primeiro as mãos.</li>
+   <li>Depois os pés.</li>
+   <li>Mãos e pés juntos.</li>
+   <li>Mão e pé independentes.</li>
+  </ol>
+  <p class="depois muted"><b>Está começando?</b> Você chega na bateria mais preparado.<br><b>Já toca e parou?</b> Você treina o que ficou para trás.</p>
  </div>
-</section>
-
-<!-- BLOCO 5 · a ideia central e o método -->
-<section class="sec wrap">
- <h2>Sua coordenação começa <span class="g">antes da bateria</span></h2>
- <p class="lead muted narrow" style="text-align:center;margin-bottom:40px">No Coordenação do Zero, você treina a coordenação com o seu corpo, em casa, sem instrumento nenhum:</p>
- <div class="cards">
-  <div class="card"><span class="n g">01</span><h3>Um passo de cada vez.</h3><p>Cada aula treina um movimento só, do mais simples ao mais difícil.</p></div>
-  <div class="card"><span class="n g">02</span><h3>No seu ritmo.</h3><p>O treino é leve e vai crescendo devagar, sem a pressão de tocar uma música inteira.</p></div>
-  <div class="card"><span class="n g">03</span><h3>Mão e pé independentes.</h3><p>Quando você sentar na bateria, a base já está pronta.</p></div>
- </div>
- <p class="depois muted narrow">Se você está começando, é o começo certo. Se já toca e está parado, é a base que faltou para você voltar a evoluir.</p>
 </section>
 
 <!-- BLOCO 6 · o que tem dentro -->
 <section class="sec wrap">
  <h2>O que você <span class="g">recebe</span></h2>
- <ul class="recebe">
-  <li><b>44 videoaulas curtas</b>(2 h 18 min no total), para assistir e treinar junto, aula por aula.</li>
-  <li><b>E-book de 77 páginas</b>com os exercícios, para você treinar mesmo sem abrir o vídeo.</li>
-  <li><b>Um caminho em ordem:</b>você sempre sabe qual é o próximo exercício.</li>
-  <li><b>Nada para comprar:</b>sem bateria, sem pad, sem baqueta. Só mãos e pés.</li>
+ <ul class="recebe tres">
+  <li><b>44 videoaulas curtas</b>para assistir e treinar junto.</li>
+  <li><b>E-book com os exercícios</b>para treinar mesmo sem abrir o vídeo.</li>
+  <li><b>Nada para comprar:</b>sem bateria, sem pad e sem baqueta.</li>
  </ul>
  <!-- BLOCO 7 · botão 2 -->
  <div class="btn-row" style="margin-top:44px"><a class="btn gb" href="https://pay.hotmart.com/B91506771O?checkoutMode=10">Quero treinar minha coordenação</a></div>
@@ -316,6 +320,15 @@ fbq('init','1936413763468955');fbq('track','PageView');
    </div>
   </div>
  </div>
+</section>
+
+<!-- depoimentos · só os autorizados pelo aluno -->
+<section class="sec wrap" id="depoimentos">
+ <h2>O que dizem <span class="g">do meu método</span></h2>
+ <div class="depo">
+  <blockquote class="card"><p>"Muito agradado com o seu método e material, tem-me ajudado muito a desenvolver a minha técnica na bateria."</p><footer>Sergio</footer></blockquote>
+ </div>
+ <p class="depo-nota">Comentário sobre os cursos e o material do Método para Bateria.</p>
 </section>
 
 <!-- BLOCO 9 · preço -->
@@ -341,27 +354,13 @@ fbq('init','1936413763468955');fbq('track','PageView');
  </div>
 </section>
 
-<!-- BLOCO 11 · comprei, e agora? -->
-<section class="sec wrap" style="padding-top:20px">
- <div class="narrow">
-  <h2>Comprei, <span class="g">e agora?</span></h2>
-  <ol class="passos muted">
-   <li>Você recebe a confirmação no seu e-mail.</li>
-   <li>O acesso chega pela Hotmart, com o link da área de aluno.</li>
-   <li>Lá estão as 44 aulas e o e-book. É só abrir e começar pela aula 1.</li>
-  </ol>
- </div>
-</section>
-
 <!-- BLOCO 12 · perguntas frequentes -->
 <section class="sec wrap">
  <div class="narrow">
   <h2>Perguntas <span class="g">frequentes</span></h2>
   <div class="faq">
-   <details><summary>Preciso de bateria?</summary><p class="muted">Não. O curso inteiro é feito só com o seu corpo, mãos e pés.</p></details>
-   <details><summary>E se eu já toco?</summary><p class="muted">Serve também. Se você está parado no mesmo lugar, o curso refaz a base com um estudo organizado, e você volta a evoluir.</p></details>
-   <details><summary>Quanto tempo por dia?</summary><p class="muted">Poucos minutos. As aulas são curtas e você treina no seu ritmo.</p></details>
-   <details><summary>Como eu acesso?</summary><p class="muted">Pela Hotmart, no celular ou no computador, logo depois da compra.</p></details>
+   <details><summary>Quanto tempo por dia?</summary><p class="muted">Poucos minutos. As aulas são curtas.</p></details>
+   <details><summary>Como eu acesso?</summary><p class="muted">O link chega no seu e-mail logo depois da compra. Você assiste pela Hotmart, no celular ou no computador.</p></details>
    <details><summary>Quais as formas de pagamento?</summary><p class="muted">Cartão de crédito (até 4x), Pix, boleto e PayPal.</p></details>
   </div>
  </div>
