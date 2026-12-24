@@ -70,6 +70,7 @@ p+p{margin-top:16px}
 .video .play2:after{content:"";margin-left:6px;border-left:22px solid #0F0F0F;border-top:13px solid transparent;border-bottom:13px solid transparent}
 .video .play2{background:linear-gradient(120deg,#967038,#CEAA6C 45%,#F2DA9C 70%,#CEAA6C)}
 .video.tocando .play2,.video:not(.tocando) .ctl .pau{display:none}
+@media (max-width:700px){.video .play2,.vthumb .play{width:54px;height:54px}.vthumb .play:after,.video .play2:after{margin-left:4px;border-left-width:16px;border-top-width:10px;border-bottom-width:10px}}
 .video .ctl{position:absolute;right:10px;bottom:16px;display:flex;gap:8px;transition:opacity .3s}
 .video .ctl button{all:unset;cursor:pointer;width:44px;height:44px;border-radius:50%;background:rgba(15,15,15,.62);display:flex;align-items:center;justify-content:center}
 .video .ctl svg{width:22px;height:22px;fill:none;stroke:#F2DA9C;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -236,7 +237,7 @@ fbq('init','1936413763468955');fbq('track','PageView');
  <div class="dentro">
   <div class="video" id="video">
    <button type="button" class="vthumb" aria-label="Assistir ao vídeo do curso Coordenação do Zero">
-    <img src="assets/capa-video-base-coordenacao.webp" alt="Willer Ferreira sentado na bateria, explicando a base da coordenação" width="1280" height="720" loading="lazy">
+    <img src="assets/capa-video-pagina-coordenacao.webp" alt="Willer Ferreira sentado na bateria, explicando a base da coordenação" width="1280" height="720" loading="lazy">
     <span class="play gb"></span>
    </button>
   </div>
@@ -381,7 +382,7 @@ fbq('init','1936413763468955');fbq('track','PageView');
    com RITMO = 1 ela mostra o andamento real. Ela sempre chega ao fim junto com o vídeo. */
 document.querySelector('.vthumb').addEventListener('click',function(){
  var RITMO=.55,v=document.getElementById('video'),some;
- v.innerHTML='<video src="assets/video-base-coordenacao.mp4" poster="assets/capa-video-base-coordenacao.webp" playsinline disablepictureinpicture></video>'+
+ v.innerHTML='<video src="assets/video-pagina-coordenacao.mp4" poster="assets/capa-video-pagina-coordenacao.webp" playsinline disablepictureinpicture></video>'+
   '<button type="button" class="play2 gb" aria-label="Tocar o vídeo"></button>'+
   '<div class="ctl"><button type="button" class="pau" aria-label="Pausar ou continuar o vídeo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg></button>'+
   '<button type="button" class="som" aria-label="Ligar ou desligar o som"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="on" d="M17 9a4 4 0 0 1 0 6"/><path class="off" d="M17 10l4 4M21 10l-4 4"/></svg></button>'+
